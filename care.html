@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<!--
+  Page: care.html
+  Author: Rowan Taylor | ITEC 236 Final Project | Instructor: Jeff Miller
+  Date produced: 12/11/2026
+  Date tested: 12/11/2026
+  Comments: Shared header/footer, one main stylesheet (css/main.css). 
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Care & Troubleshooting | Terrarium Building</title>
+  <meta name="author" content="Rowan Taylor">
+  <meta name="description" content="Terrarium care for watering, light, pruning, pests, and a table of problems and fixes.">
+  <meta name="keywords" content="terrarium care, watering, mold, pests, troubleshooting">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/SlickNav/1.0.10/slicknav.min.css">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="css/main.css" media="screen">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="index.html">Terrarium Building</a>
+      <nav aria-label="Main navigation">
+      <ul id="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="types.html">Terrarium Types</a></li>
+        <li><a href="materials.html">Plants &amp; Materials</a></li>
+        <li><a href="build.html">Step-by-Step Build</a></li>
+        <li><a href="care.html" class="current" aria-current="page">Care &amp; Troubleshooting</a></li>
+        <li><a href="contact.html">Gallery &amp; Contact</a></li>
+      </ul>
+      </nav>
+    </div>
+    <div class="layers" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+  </header>
+  <main id="main">
+    <h1>Care &amp; Troubleshooting</h1>
+    <aside class="toc" aria-label="On this page"><p>On this page:</p><ul><li><a href="#basics">Care basics</a></li><li><a href="#read">Reading your terrarium</a></li><li><a href="#routine">Routine</a></li><li><a href="#fixes">Troubleshooting</a></li><li><a href="#pests">Pests</a></li><li><a href="#faq">Questions</a></li></ul></aside>
+
+    <section id="basics">
+      <h2>Care basics</h2>
+      <div class="cards care-cards">
+        <section class="card"><h3>Watering</h3>
+          <ul>
+            <li>Water lightly. Soil should be damp, not soggy.</li>
+            <li>Closed jars: every few weeks, if at all.</li>
+            <li>Open jars: when the top inch of soil feels dry, usually every 2 to 4 weeks for succulents.</li>
+            <li>Use a spray bottle or a small spoon of water for control.</li>
+            <li>Use filtered water when possible.</li>
+          </ul>
+        </section>
+        <section class="card"><h3>Light &amp; temperature</h3>
+          <ul>
+            <li>Bright, indirect light suits most plants.</li>
+            <li>Avoid direct sun through glass. It can cook your plants.</li>
+            <li>Rotate the jar weekly for even growth.</li>
+            <li>Keep it around 65 to 80&deg;F, away from heaters and cold drafts.</li>
+            <li>In dark rooms, use an LED grow light on a timer for 8 to 12 hours.</li>
+          </ul>
+        </section>
+        <section class="card"><h3>Pruning &amp; cleaning</h3>
+          <ul>
+            <li>Trim overgrown plants with clean scissors.</li>
+            <li>Remove dead leaves right away so they do not mold.</li>
+            <li>Wipe the inside of the glass with a damp paper towel.</li>
+            <li>Use water only; no cleaners.</li>
+            <li>Skip fertilizer. It makes plants outgrow the jar.</li>
+          </ul>
+        </section>
+      </div>
+    </section>
+
+    <section id="read" class="note">
+      <h2>Reading your terrarium</h2>
+      <p>In a closed jar, the glass tells you what the plants need:</p>
+      <ul>
+        <li><strong>Light fog in the morning that clears by afternoon:</strong> perfect.</li>
+        <li><strong>Heavy fog or dripping all day:</strong> too wet. Open the lid.</li>
+        <li><strong>No fog for several days and drooping plants:</strong> too dry. Add a little water.</li>
+      </ul>
+    </section>
+
+    <section id="routine">
+      <h2>Routine</h2>
+      <ul>
+        <li><strong>Weekly:</strong> look for mold, fog, and yellow leaves, and rotate the jar.</li>
+        <li><strong>Monthly:</strong> trim growth, wipe the glass, and check the soil moisture.</li>
+        <li><strong>Every season:</strong> adjust the light. Winter sun is weaker, and summer sun can overheat the glass.</li>
+        <li><strong>Once a year:</strong> replace plants that have outgrown the jar and refresh the top layer.</li>
+      </ul>
+    </section>
+
+    <section id="fixes">
+      <h2>Troubleshooting</h2>
+    <div class="table-wrap">
+    <table>
+      <caption>Problems and fixes</caption>
+      <thead><tr><th scope="col">What you see</th><th scope="col">Likely cause</th><th scope="col">What to do</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Fogged glass all day</th><td data-label="Likely cause">Too much moisture</td><td data-label="What to do">Open the lid for a few hours or a day, then close it again.</td></tr>
+        <tr><th scope="row">No fog at all, plants droopy</th><td data-label="Likely cause">Too dry</td><td data-label="What to do">Mist lightly or add a small splash of water down the glass.</td></tr>
+        <tr><th scope="row">White or gray fuzz on soil</th><td data-label="Likely cause">Mold from too much moisture</td><td data-label="What to do">Spoon out the mold and vent the jar. You can also temporarily uproot affected plants and rinse the roots with heavily diluted hydrogen peroxide.</td></tr>
+        <tr><th scope="row">Yellow, mushy leaves</th><td data-label="Likely cause">Overwatering or old leaves</td><td data-label="What to do">Remove them, let the soil dry, and water less.</td></tr>
+        <tr><th scope="row">Tall, thin, pale stems</th><td data-label="Likely cause">Not enough light</td><td data-label="What to do">Move to brighter indirect light and trim back.</td></tr>
+        <tr><th scope="row">Brown, crispy leaf tips</th><td data-label="Likely cause">Direct sun or air too dry</td><td data-label="What to do">Move out of direct sun; add humidity for closed-jar plants.</td></tr>
+        <tr><th scope="row">Tiny flies near the soil</th><td data-label="Likely cause">Fungus gnats from wet soil</td><td data-label="What to do">Let the top dry out, and use yellow sticky traps nearby.</td></tr>
+        <tr><th scope="row">White cottony spots on stems</th><td data-label="Likely cause">Mealybugs</td><td data-label="What to do">Dab with a cotton swab dipped in rubbing alcohol; repeat weekly.</td></tr>
+        <tr><th scope="row">Plants pressing the glass</th><td data-label="Likely cause">Outgrown the jar</td><td data-label="What to do">Trim with clean scissors, or replant the extra into a new jar.</td></tr>
+        <tr><th scope="row">Sour or swampy smell</th><td data-label="Likely cause">Stagnant water in the drainage layer</td><td data-label="What to do">Leave it open to dry; if it sticks around, rebuild with fresh gravel and charcoal.</td></tr>
+      </tbody>
+      <tfoot><tr><td colspan="3">If a problem keeps coming back, move the jar to a new spot and change one thing at a time.</td></tr></tfoot>
+    </table>
+    </div>
+    </section>
+
+    <section id="pests">
+      <h2>Pests</h2>
+      <p>Pests are uncommon in a clean terrarium, but they can arrive on a new plant. Check leaves and soil before you plant, and keep new plants apart for a week.</p>
+      <ul><li><strong>Fungus gnats:</strong> small flies that come from damp soil. Let the surface dry and use sticky traps.</li><li><strong>Mealybugs:</strong> white cottony specks. Wipe them off with an alcohol-dipped cotton swab.</li><li><strong>Springtails:</strong> tiny white bugs that eat mold. They are helpful, and many keepers add them on purpose.</li></ul>
+    </section>
+
+    <section id="faq">
+      <h2>Questions</h2>
+      <details><summary>How long can I leave my terrarium without care?</summary><p>A closed terrarium with good light can go a few weeks. Check it at least once a week. An open one needs watering about every 2 to 4 weeks, depending on the plants.</p></details>
+      <details><summary>Should I fertilize?</summary><p>Almost never. Terrarium plants grow slowly. Extra nutrients mostly make them leggy and crowd the jar.</p></details>
+      <details><summary>My plants are growing too big. Now what?</summary><p>Trim the tops, or take cuttings and start a second jar. Healthy growth is a good sign.</p></details>
+      <details><summary>When should I start over?</summary><p>If mold, smell, or pests keep returning after you have fixed the moisture, empty the jar, wash it, and rebuild with fresh soil and gravel.</p></details>
+    </section>
+  </main>
+  <audio id="bg-audio" src="media/violets-letter.mp3" autoplay loop preload="auto">Your browser does not support the audio element.</audio>
+  <button type="button" id="audio-toggle" class="audio-toggle">Music: on</button>
+  <footer class="site-footer">
+    <section class="comments">
+      <h2>Comments</h2>
+      <p>Built by Rowan Taylor for ITEC 236 at Southern Illinois University Carbondale. Background music: &ldquo;Violet&rsquo;s Letter&rdquo; by Evan Call, from the <em>Violet Evergarden</em> soundtrack (<em>Violet Evergarden: Automemories</em>).</p>
+    </section>
+    <p class="dates">Date tested: 12/11/2026</p>
+  </footer>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/SlickNav/1.0.10/jquery.slicknav.min.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>

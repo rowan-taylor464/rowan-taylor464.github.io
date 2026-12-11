@@ -1,0 +1,183 @@
+/* Terrarium Building | main stylesheet | Rowan Taylor | ITEC 236
+   Palette: 262025 (soil), 337B7F (teal), 70AE6E (leaf), CDE094 (moss). Flexbox only. */
+:root{
+  --soil:#262025; --teal:#337B7F; --leaf:#70AE6E; --moss:#CDE094;
+  --paper:#F6FAEA; --radius:18px;
+}
+*,*::before,*::after{box-sizing:border-box}
+body{font-family:"Rubik","Segoe UI",Arial,sans-serif;font-size:1.0625rem;line-height:1.65;color:var(--soil);background:var(--paper);display:flex;flex-direction:column;min-height:100vh}
+h1,h2,h3,.logo{font-family:"Quicksand","Segoe UI",Arial,sans-serif;line-height:1.2}
+h1{font-size:2.4rem;margin:1.5rem 0 .5rem}
+h2{font-size:1.5rem;margin:0 0 .6rem;color:var(--teal)}
+h3{font-size:1.2rem;margin:0 0 .3rem}
+a{color:var(--teal)}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--soil);outline-offset:2px}
+img{max-width:100%;height:auto;display:block;border-radius:var(--radius);background:var(--moss)}
+.skip{position:absolute;left:-999px;top:0;background:var(--moss);color:var(--soil);padding:.5rem 1rem;z-index:20}
+.skip:focus{left:0}
+
+/* Header: the four-stripe bar echoes the layers of a terrarium */
+.site-header{background:var(--soil);color:var(--moss)}
+.header-inner{max-width:1100px;margin:0 auto;padding:.9rem 1.25rem;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.5rem}
+.logo{font-size:1.5rem;font-weight:700;color:var(--moss);text-decoration:none}
+nav ul{list-style:none;margin:0;padding:0;display:flex!important;flex-wrap:wrap;gap:.25rem} /* !important: SlickNav hides the original list inline */
+nav a{display:block;padding:.4rem .8rem;border-radius:999px;color:var(--moss);text-decoration:none;font-family:"Quicksand",Arial,sans-serif;font-weight:600;transition:background-color .25s,color .25s}
+nav a:hover,nav a:focus-visible{background:var(--teal);color:#fff}
+nav a.current{background:var(--leaf);color:var(--soil)}
+.layers{display:flex;height:8px}
+.layers span{flex:1}
+.layers span:nth-child(1){background:var(--soil)}
+.layers span:nth-child(2){background:var(--teal)}
+.layers span:nth-child(3){background:var(--leaf)}
+.layers span:nth-child(4){background:var(--moss)}
+
+main{flex:1;width:100%;max-width:1100px;margin:0 auto;padding:0 1.25rem 2.5rem}
+.lead{font-size:1.2rem;max-width:42rem}
+p,li{max-width:46rem}
+
+/* Home */
+.hero{display:flex;flex-wrap:wrap;align-items:center;gap:2rem;padding:2rem 0}
+.hero-text{flex:1 1 340px}
+.hero-image{flex:1 1 340px;overflow:hidden;border-radius:var(--radius)}
+.audio-label{font-weight:600;margin-bottom:.3rem}
+audio{width:100%;max-width:420px}
+.why{background:var(--moss);padding:1.5rem 1.75rem;border-radius:var(--radius);margin-bottom:2rem}
+.why h2{color:var(--soil)}
+.why ul{margin:0;padding-left:1.25rem}
+.cards{display:flex;flex-wrap:wrap;gap:1.25rem}
+.card{flex:1 1 220px;background:#fff;border:2px solid var(--leaf);border-radius:var(--radius);padding:1.25rem;color:var(--soil);text-decoration:none;transition:background-color .3s,transform .3s}
+a.card:hover,a.card:focus-visible{background:var(--moss);transform:translateY(-4px)}
+.card h3{color:var(--teal)}
+.card p{margin:0}
+
+/* Required: transition/transform on an image */
+img.zoom{transition:transform .5s ease}
+img.zoom:hover{transform:scale(1.08) rotate(-1deg)}
+
+/* Two-column layout (types.html, contact.html) */
+.two-col{display:flex;flex-wrap:nowrap;gap:2rem;margin:1.5rem 0}
+.col{flex:1 1 0;min-width:0}
+.col img{margin-bottom:1rem;width:100%;aspect-ratio:4/3;object-fit:cover}
+.animals{display:flex;flex-wrap:wrap;gap:1rem;margin-top:1rem}
+.animals img{flex:1 1 200px;min-width:0;aspect-ratio:4/3;object-fit:cover}
+.note{background:#fff;border-left:8px solid var(--leaf);border-radius:var(--radius);padding:1.25rem 1.5rem;margin-top:1rem}
+
+/* Table */
+.table-wrap{overflow-x:auto;margin:1.5rem 0}
+table{width:100%;border-collapse:separate;border-spacing:0;background:#fff}
+caption{font-family:"Quicksand",Arial,sans-serif;font-weight:700;font-size:1.2rem;text-align:left;padding:.5rem 0;color:var(--teal)}
+/* Rounded table: borders sit on the cells so the corner cells can be rounded */
+th,td{border-right:1px solid var(--soil);border-bottom:1px solid var(--soil);padding:.55rem .75rem;text-align:left}
+thead th{background:var(--teal);color:#fff;border-top:1px solid var(--soil)}
+thead th:first-child,tbody th{border-left:1px solid var(--soil)}
+tfoot td{border-left:1px solid var(--soil)}
+thead th:first-child{border-top-left-radius:var(--radius)}
+thead th:last-child{border-top-right-radius:var(--radius)}
+tfoot td{border-bottom-left-radius:var(--radius);border-bottom-right-radius:var(--radius)}
+tbody th{background:var(--moss);font-weight:600}
+tbody tr:nth-child(even) td{background:var(--paper)}
+tfoot td{background:var(--moss);font-weight:600}
+
+.supplies{display:flex;flex-wrap:wrap;gap:2rem;align-items:center;margin-top:2rem}
+.supplies-text{flex:1 1 320px}
+.supplies-img{flex:1 1 320px}
+
+/* Build */
+.build{display:flex;flex-wrap:wrap;gap:2rem;align-items:flex-start}
+.steps{flex:1 1 340px;margin:0;padding-left:1.5rem}
+.steps li{margin-bottom:1rem;padding-left:.4rem}
+.steps li::marker{font-family:"Quicksand",Arial,sans-serif;font-weight:700;color:var(--teal);font-size:1.4rem}
+.steps h2{font-size:1.3rem;margin-bottom:.2rem}
+.steps p{margin:0}
+.media{flex:1 1 340px}
+video{width:100%;border-radius:var(--radius);background:var(--soil);margin-bottom:1rem}
+
+/* Care */
+.care-cards .card ul{padding-left:1.1rem;margin:0}
+.care-cards .card li{margin-bottom:.4rem}
+
+/* Gallery + form */
+.gallery{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.75rem}
+.gallery li{flex:1 1 30%;min-width:110px;overflow:hidden;border-radius:var(--radius)}
+.gallery img{margin:0;width:100%;aspect-ratio:1/1;object-fit:cover}
+form{display:flex;flex-direction:column;background:#fff;border:2px solid var(--leaf);border-radius:var(--radius);padding:1.25rem}
+label{font-weight:700;margin:.6rem 0 .2rem}
+input,textarea{font:inherit;padding:.55rem .7rem;border:2px solid var(--teal);border-radius:10px;width:100%}
+.buttons{display:flex;gap:.75rem;margin-top:1.1rem}
+button,.button{font-family:"Quicksand",Arial,sans-serif;font-weight:700;font-size:1rem;padding:.6rem 1.4rem;border-radius:999px;border:2px solid var(--soil);cursor:pointer;background:var(--moss);color:var(--soil);text-decoration:none;display:inline-block;transition:background-color .25s,color .25s}
+button[type="submit"],.button{background:var(--leaf)}
+button:hover,.button:hover{background:var(--teal);color:#fff;border-color:var(--teal)}
+
+/* Response */
+.response{padding:1rem 0}
+dl{display:flex;flex-wrap:wrap;background:#fff;border:2px solid var(--leaf);border-radius:var(--radius);padding:1rem 1.25rem;max-width:36rem}
+dt{flex:0 0 9rem;font-weight:700;color:var(--teal)}
+dd{flex:1 0 calc(100% - 10rem);margin:0 0 .6rem;overflow-wrap:anywhere}
+
+/* Footer */
+.site-footer{background:var(--soil);color:var(--moss);padding:1.25rem}
+.site-footer>*{max-width:1100px;margin-left:auto;margin-right:auto}
+.site-footer h2{color:var(--leaf);font-size:1.15rem}
+.site-footer p{margin-top:0;margin-bottom:.5rem}
+.dates{font-size:.95rem}
+
+/* SlickNav (mobile menu) */
+.slicknav_menu{display:none;background:transparent;padding:0;font-size:1rem}
+.slicknav_btn{background:var(--teal);border-radius:10px;margin:0;color:#fff}
+.slicknav_menu .slicknav_menutxt{font-family:"Quicksand",Arial,sans-serif;font-weight:700;text-shadow:none}
+.slicknav_menu .slicknav_icon-bar{background:#fff;box-shadow:none}
+.slicknav_nav{background:var(--soil);margin-top:.5rem;border-radius:var(--radius);padding:.4rem}
+.slicknav_nav a{color:var(--moss);border-radius:10px;margin:0}
+.slicknav_nav a:hover,.slicknav_nav a:focus{background:var(--teal);color:#fff}
+
+/* Media queries (screen) */
+@media screen and (max-width:760px){
+  .two-col{flex-wrap:wrap}
+  .col{flex:1 1 100%}
+  nav ul#menu{display:none!important}
+  .slicknav_menu{display:block;flex:1 1 100%}
+  .header-inner{align-items:flex-start}
+  h1{font-size:2rem}
+}
+@media screen and (max-width:480px){
+  .two-col,.gallery-contact{flex-direction:column}
+  main{padding:0 1rem 2rem}
+  .hero{padding-top:1rem}
+  .buttons{flex-direction:column}
+  /* table stacks into labeled rows */
+  thead{position:absolute;left:-9999px}
+  table,tbody,tfoot,tr,th,td{display:block}
+  th,td{border:0!important;border-radius:0!important}
+  tbody tr{border:2px solid var(--teal);border-radius:var(--radius);overflow:hidden;margin-bottom:.75rem}
+  tfoot td{border-radius:var(--radius)!important;border:2px solid var(--teal)!important}
+  td[data-label]{display:flex;gap:.5rem}
+  td[data-label]::before{content:attr(data-label)": ";font-weight:700;flex:0 0 6.5rem}
+  dt{flex-basis:100%}
+  dd{flex-basis:100%}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* Music toggle (fixed, bottom right) */
+.audio-toggle{position:fixed;right:1rem;bottom:calc(1rem + env(safe-area-inset-bottom,0px));z-index:30;background:var(--moss);box-shadow:0 2px 8px rgba(38,32,37,.35)}
+.media .credit{font-size:.9rem;margin:-.5rem 0 1rem}
+
+/* Longer content pages */
+h2{scroll-margin-top:1rem}
+section[id]{margin-top:2rem}
+section[id]>h2{font-size:1.7rem}
+h3{color:var(--teal)}
+.steps h3{font-size:1.25rem;margin-bottom:.2rem}
+.toc{background:#fff;border:2px solid var(--leaf);border-radius:var(--radius);padding:.9rem 1.25rem;margin:1.25rem 0}
+.toc p{margin:0 0 .4rem;font-weight:700;font-family:"Quicksand",Arial,sans-serif}
+.toc ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.5rem}
+.toc a{display:block;padding:.25rem .8rem;border-radius:999px;background:var(--moss);color:var(--soil);text-decoration:none;font-weight:500;transition:background-color .25s,color .25s}
+.toc a:hover,.toc a:focus-visible{background:var(--teal);color:#fff}
+.cards .card ul{padding-left:1.1rem;margin:.3rem 0 0}
+.cards .card li{margin-bottom:.35rem}
+.note p{margin-top:0}
+details{background:#fff;border:2px solid var(--leaf);border-radius:var(--radius);padding:.2rem 1.1rem;margin-bottom:.75rem;max-width:46rem}
+summary{cursor:pointer;font-family:"Quicksand",Arial,sans-serif;font-weight:700;padding:.6rem 0;color:var(--teal)}
+details[open] summary{margin-bottom:.1rem}
+details p{margin:.2rem 0 .8rem}
+@media screen and (min-width:761px){.media{position:sticky;top:1rem}}
+.media img{margin-bottom:.75rem}

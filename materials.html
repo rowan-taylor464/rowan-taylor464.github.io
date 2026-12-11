@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<!--
+  Page: materials.html
+  Author: Rowan Taylor | ITEC 236 Final Project | Instructor: Jeff Miller
+  Date produced: 12/09/2026
+  Date tested: 12/11/2026
+  Comments: Shared header/footer, one main stylesheet (css/main.css).
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plants & Materials | Terrarium Building</title>
+  <meta name="author" content="Rowan Taylor">
+  <meta name="description" content="Compare terrarium plants, learn about soil layers, rocks and wood, and see a budget supplies list.">
+  <meta name="keywords" content="terrarium plants, supplies, soil, moss, succulents, budget">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/SlickNav/1.0.10/slicknav.min.css">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="css/main.css" media="screen">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="index.html">Terrarium Building</a>
+      <nav aria-label="Main navigation">
+      <ul id="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="types.html">Terrarium Types</a></li>
+        <li><a href="materials.html" class="current" aria-current="page">Plants &amp; Materials</a></li>
+        <li><a href="build.html">Step-by-Step Build</a></li>
+        <li><a href="care.html">Care &amp; Troubleshooting</a></li>
+        <li><a href="contact.html">Gallery &amp; Contact</a></li>
+      </ul>
+      </nav>
+    </div>
+    <div class="layers" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+  </header>
+  <main id="main">
+    <h1>Plants &amp; Materials</h1>
+    <aside class="toc" aria-label="On this page"><p>On this page:</p><ul><li><a href="#plants">Plant picker</a></li><li><a href="#avoid">Plants to skip</a></li><li><a href="#layers">Soil &amp; layers</a></li><li><a href="#hardscape">Rocks &amp; wood</a></li><li><a href="#supplies">Supplies &amp; budget</a></li><li><a href="#sourcing">Sourcing &amp; safety</a></li></ul></aside>
+
+    <section id="plants">
+      <h2>Plant picker</h2>
+      <p>Pick plants from the same &ldquo;best for&rdquo; group. You usually want small plants (2-inch pots), and you can trim them if they grow too big.</p>
+    </section>
+    <div class="table-wrap">
+    <table>
+      <caption>Beginner-friendly terrarium plants compared</caption>
+      <thead><tr><th scope="col">Plant</th><th scope="col">Best for</th><th scope="col">Light</th><th scope="col">Humidity</th><th scope="col">Size</th><th scope="col">Difficulty</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Fittonia (nerve plant)</th><td data-label="Best for">Closed</td><td data-label="Light">Low to medium</td><td data-label="Humidity">High</td><td data-label="Size">Small</td><td data-label="Difficulty">Easy</td></tr>
+        <tr><th scope="row">Sheet moss</th><td data-label="Best for">Closed</td><td data-label="Light">Low</td><td data-label="Humidity">High</td><td data-label="Size">Very small</td><td data-label="Difficulty">Easy</td></tr>
+        <tr><th scope="row">Selaginella (spikemoss)</th><td data-label="Best for">Closed</td><td data-label="Light">Low to medium</td><td data-label="Humidity">High</td><td data-label="Size">Small</td><td data-label="Difficulty">Medium</td></tr>
+        <tr><th scope="row">Baby's tears</th><td data-label="Best for">Closed</td><td data-label="Light">Medium</td><td data-label="Humidity">High</td><td data-label="Size">Small</td><td data-label="Difficulty">Medium</td></tr>
+        <tr><th scope="row">Button fern</th><td data-label="Best for">Closed</td><td data-label="Light">Low to medium</td><td data-label="Humidity">High</td><td data-label="Size">Small</td><td data-label="Difficulty">Medium</td></tr>
+        <tr><th scope="row">Polka dot plant</th><td data-label="Best for">Closed</td><td data-label="Light">Medium</td><td data-label="Humidity">High</td><td data-label="Size">Small (prune often)</td><td data-label="Difficulty">Medium</td></tr>
+        <tr><th scope="row">Creeping fig</th><td data-label="Best for">Closed</td><td data-label="Light">Medium</td><td data-label="Humidity">High</td><td data-label="Size">Small (prune often)</td><td data-label="Difficulty">Medium</td></tr>
+        <tr><th scope="row">Peperomia</th><td data-label="Best for">Either</td><td data-label="Light">Medium</td><td data-label="Humidity">Medium</td><td data-label="Size">Small</td><td data-label="Difficulty">Easy</td></tr>
+        <tr><th scope="row">Pilea (friendship plant)</th><td data-label="Best for">Either</td><td data-label="Light">Medium</td><td data-label="Humidity">Medium</td><td data-label="Size">Medium</td><td data-label="Difficulty">Easy</td></tr>
+        <tr><th scope="row">Haworthia</th><td data-label="Best for">Open</td><td data-label="Light">Bright</td><td data-label="Humidity">Low</td><td data-label="Size">Small</td><td data-label="Difficulty">Easy</td></tr>
+        <tr><th scope="row">Echeveria</th><td data-label="Best for">Open</td><td data-label="Light">Bright</td><td data-label="Humidity">Low</td><td data-label="Size">Small</td><td data-label="Difficulty">Medium</td></tr>
+        <tr><th scope="row">Jade plant</th><td data-label="Best for">Open</td><td data-label="Light">Bright</td><td data-label="Humidity">Low</td><td data-label="Size">Medium</td><td data-label="Difficulty">Easy</td></tr>
+        <tr><th scope="row">Small cactus</th><td data-label="Best for">Open</td><td data-label="Light">Bright</td><td data-label="Humidity">Low</td><td data-label="Size">Small</td><td data-label="Difficulty">Easy</td></tr>
+        <tr><th scope="row">Air plant (Tillandsia)</th><td data-label="Best for">Open</td><td data-label="Light">Bright, indirect</td><td data-label="Humidity">Low to medium</td><td data-label="Size">Small</td><td data-label="Difficulty">Easy</td></tr>
+      </tbody>
+      <tfoot><tr><td colspan="6">Tip: buy small plants (2-inch pots). They fit better and cost less. You can trim them if they grow too big.</td></tr></tfoot>
+    </table>
+    </div>
+    <section>
+      <ul><li><strong>Light:</strong> &ldquo;low to medium&rdquo; means a bright room with no direct sun. &ldquo;Bright&rdquo; means a window that gets some sun.</li><li><strong>Size:</strong> a plant that will stay under a few inches is best. Fast growers need trimming every few weeks.</li><li><strong>Difficulty:</strong> start with the &ldquo;Easy&rdquo; plants and add harder ones later.</li></ul>
+    </section>
+
+    <section id="avoid">
+      <h2>Plants to avoid</h2>
+      <ul>
+        <li><strong>Fast, large growers</strong> such as pothos, English ivy, mint, and spider plants. They fill a jar in weeks.</li>
+        <li><strong>Large-blooming plants</strong> that need strong light. Their flowers tend to take too much energy from the rest of the tiny plant.</li>
+        <li><strong>Anything with pests.</strong> Check leaves and soil before planting, and quarantine new plants for a week.</li>
+      </ul>
+    </section>
+
+    <section id="layers">
+      <h2>Soil &amp; layers</h2>
+      <div class="cards">
+        <section class="card"><h3>Drainage layer</h3><ul><li>About 1 inch of pea gravel in small jars, up to 2 inches in tall ones.</li><li>Gives extra water a place to go, away from the roots.</li><li>Pebbles, lava rock, or aquarium gravel all work.</li></ul></section>
+        <section class="card"><h3>Barrier and charcoal</h3><ul><li>A thin sheet of window screen or sphagnum moss keeps soil out of the gravel.</li><li>A thin layer of horticultural charcoal helps keep the water and air fresh.</li><li>Add charcoal most for closed jars.</li></ul></section>
+        <section class="card"><h3>Substrate (soil)</h3><ul><li>Aim for 2 to 3 inches deep.</li><li><strong>Closed:</strong> a tropical or houseplant mix with a handful of orchid bark or perlite.</li><li><strong>Open:</strong> about half cactus mix and half sand, perlite, or pumice.</li></ul></section>
+        <section class="card"><h3>Top layer</h3><ul><li>Live moss or a thin layer of sand or fine gravel.</li><li>Hides soil, adds color, and helps hold moisture.</li><li>Skip fertilizer; it only makes plants overgrow.</li></ul></section>
+      </div>
+    </section>
+
+    <section id="hardscape">
+      <h2>Rocks, wood &amp; d&eacute;cor</h2>
+      <ul><li><strong>Rocks:</strong> smooth stones and slate make hills and paths. Avoid limestone and shells in moss jars, since they can change the soil.</li><li><strong>Wood:</strong> driftwood, cork bark, and small sticks add height. Use pieces that have dried completely.</li><li><strong>Clean everything first:</strong> scrub and rinse found items, boil small rocks and sticks for 10 to 15 minutes, and let them cool.</li><li><strong>D&eacute;cor:</strong> small figures and fairy houses are fun. Use plastic, glass, or ceramic, never metal that rusts.</li></ul>
+    </section>
+
+    <section id="supplies">
+      <h2>Supplies &amp; budget</h2>
+      <div class="supplies">
+        <div class="supplies-text">
+          <p>You won't need special tools; most of this list is in your kitchen drawer or the hardware aisle:</p>
+          <ul>
+            <li>A long spoon for placing soil</li>
+            <li>Tweezers or chopsticks for planting in narrow jars</li>
+            <li>A small paintbrush for dusting soil off leaves</li>
+            <li>A spray bottle for gentle watering</li>
+            <li>Paper towels and a damp cloth for the glass</li>
+          </ul>
+        </div>
+        <div class="supplies-img"><img src="images/supplies.jpg" alt="A display table with a large open globe terrarium surrounded by small potted plants and rocks" width="800" height="600"></div>
+      </div>
+    </section>
+    <div class="table-wrap">
+    <table>
+      <caption>Shopping list with rough costs</caption>
+      <thead><tr><th scope="col">Item</th><th scope="col">What to look for</th><th scope="col">Source</th><th scope="col">Rough cost</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Container</th><td data-label="What to look for">Clear glass, no cracks, opening wide enough for your hand</td><td data-label="Source">Thrift store, yard sale, or a jar you already own</td><td data-label="Rough cost">Free to $10</td></tr>
+        <tr><th scope="row">Gravel</th><td data-label="What to look for">Small pebbles or aquarium gravel, about pea size</td><td data-label="Source">Pet store, hardware store, or garden center</td><td data-label="Rough cost">$3 to $8</td></tr>
+        <tr><th scope="row">Charcoal</th><td data-label="What to look for">Horticultural or activated charcoal</td><td data-label="Source">Garden center, aquarium aisle</td><td data-label="Rough cost">$5 to $10</td></tr>
+        <tr><th scope="row">Mesh or moss barrier</th><td data-label="What to look for">Window screen or a layer of sphagnum moss</td><td data-label="Source">Hardware store; leftover screen is fine</td><td data-label="Rough cost">Free to $5</td></tr>
+        <tr><th scope="row">Potting mix</th><td data-label="What to look for">Tropical mix for closed; cactus mix plus sand for open</td><td data-label="Source">Garden center; one small bag does many jars</td><td data-label="Rough cost">$5 to $12</td></tr>
+        <tr><th scope="row">Plants</th><td data-label="What to look for">Small (2-inch) pots from a nursery</td><td data-label="Source">Garden center, grocery store plant section, or a friend's cuttings</td><td data-label="Rough cost">$2 to $6 each</td></tr>
+        <tr><th scope="row">Moss</th><td data-label="What to look for">Live sheet or cushion moss</td><td data-label="Source">Online terrarium sellers or garden centers</td><td data-label="Rough cost">$5 to $15</td></tr>
+        <tr><th scope="row">Spoon, tweezers, spray bottle</th><td data-label="What to look for">Long handles help in narrow jars</td><td data-label="Source">Kitchen drawer, dollar store</td><td data-label="Rough cost">Free to $5</td></tr>
+      </tbody>
+      <tfoot><tr><td colspan="4">Costs are rough estimates. A first jar will usually be around $20.</td></tr></tfoot>
+    </table>
+    </div>
+
+    <section id="sourcing">
+      <h2>Sourcing &amp; safety</h2>
+      <ul>
+        <li><strong>Do not strip moss from the wild.</strong> Buy it from a seller. Your yard's moss may be suitable, but ensure it's not treated with chemicals or infested.</li>
+        <li><strong>Check plants for pets.</strong> Some common terrarium plants are toxic if chewed. The ASPCA has a free searchable plant list.</li>
+        <li><strong>Handle glass carefully</strong> and place jars on a stable surface, away from table edges.</li>
+        <li><strong>Wash your hands</strong> after handling soil, charcoal, and gravel.</li>
+      </ul>
+    </section>
+  </main>
+  <audio id="bg-audio" src="media/violets-letter.mp3" autoplay loop preload="auto">Your browser does not support the audio element.</audio>
+  <button type="button" id="audio-toggle" class="audio-toggle">Music: on</button>
+  <footer class="site-footer">
+    <section class="comments">
+      <h2>Comments</h2>
+      <p>Built by Rowan Taylor for ITEC 236 at Southern Illinois University Carbondale. Background music: &ldquo;Violet&rsquo;s Letter&rdquo; by Evan Call, from the <em>Violet Evergarden</em> soundtrack (<em>Violet Evergarden: Automemories</em>).</p>
+    </section>
+    <p class="dates">Date tested: 12/11/2026</p>
+  </footer>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/SlickNav/1.0.10/jquery.slicknav.min.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>

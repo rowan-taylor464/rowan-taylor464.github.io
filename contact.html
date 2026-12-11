@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<!--
+  Page: contact.html
+  Author: Rowan Taylor | ITEC 236 Final Project | Instructor: Jeff Miller
+  Date produced: 12/11/2026
+  Date tested: 12/11/2026
+  Comments: Shared header/footer, one main stylesheet (css/main.css).
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery & Contact | Terrarium Building</title>
+  <meta name="author" content="Rowan Taylor">
+  <meta name="description" content="Photo gallery of finished terrariums and a contact form for questions.">
+  <meta name="keywords" content="terrarium gallery, contact, form">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/SlickNav/1.0.10/slicknav.min.css">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="css/main.css" media="screen">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="index.html">Terrarium Building</a>
+      <nav aria-label="Main navigation">
+      <ul id="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="types.html">Terrarium Types</a></li>
+        <li><a href="materials.html">Plants &amp; Materials</a></li>
+        <li><a href="build.html">Step-by-Step Build</a></li>
+        <li><a href="care.html">Care &amp; Troubleshooting</a></li>
+        <li><a href="contact.html" class="current" aria-current="page">Gallery &amp; Contact</a></li>
+      </ul>
+      </nav>
+    </div>
+    <div class="layers" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+  </header>
+  <main id="main">
+
+    <h1>Gallery &amp; Contact</h1>
+    <div class="two-col gallery-contact">
+      <section class="col">
+        <h2>Gallery</h2>
+        <ul class="gallery">
+        <li><img class="zoom" src="images/gallery-1.jpg" alt="A paludarium with ferns, an orchid, driftwood, and a small waterfall above a planted water tank" width="600" height="600"></li>
+        <li><img class="zoom" src="images/gallery-2.jpg" alt="A tall glass vivarium planted with orchids, bromeliads, ferns, and moss" width="600" height="600"></li>
+        <li><img class="zoom" src="images/gallery-3.jpg" alt="A clear dome terrarium with succulents, a rock, and dark soil" width="600" height="600"></li>
+        <li><img class="zoom" src="images/gallery-4.jpg" alt="A clamp-lid jar terrarium with moss, driftwood, and red sundews" width="600" height="600"></li>
+        <li><img class="zoom" src="images/gallery-5.jpg" alt="A row of glass jars with moss terrariums, one with a tiny fairy house" width="600" height="600"></li>
+        <li><img class="zoom" src="images/gallery-6.jpg" alt="An open globe terrarium with pink flowers among potted plants" width="600" height="600"></li>
+        <li><img class="zoom" src="images/gallery-7.jpg" alt="Small ferns, dark-leaved plants, and a tiny white flower growing in a planted enclosure" width="600" height="600"></li>
+        <li><img class="zoom" src="images/gallery-8.jpg" alt="A white spotted orchid in bloom beside driftwood and green leaves" width="600" height="600"></li>
+        <li><img class="zoom" src="images/gallery-9.jpg" alt="A round glass bowl with cacti, a white stone, and colorful gravel" width="600" height="600"></li>
+        </ul>
+      </section>
+      <section class="col">
+        <h2>Ask a question</h2>
+        <form action="response.html" method="get">
+          <label for="first">First name</label>
+          <input type="text" id="first" name="first" required>
+          <label for="last">Last name</label>
+          <input type="text" id="last" name="last" required>
+          <label for="email">Email address</label>
+          <input type="email" id="email" name="email" required>
+          <label for="comments">Comments</label>
+          <textarea id="comments" name="comments" rows="5" required></textarea>
+          <div class="buttons">
+            <button type="reset">Reset</button>
+            <button type="submit">Submit</button>
+          </div>
+        </form>
+      </section>
+    </div>
+  </main>
+  <audio id="bg-audio" src="media/violets-letter.mp3" autoplay loop preload="auto">Your browser does not support the audio element.</audio>
+  <button type="button" id="audio-toggle" class="audio-toggle">Music: on</button>
+  <footer class="site-footer">
+    <section class="comments">
+      <h2>Comments</h2>
+      <p>Built by Rowan Taylor for ITEC 236 at Southern Illinois University Carbondale. Background music: &ldquo;Violet&rsquo;s Letter&rdquo; by Evan Call, from the <em>Violet Evergarden</em> soundtrack (<em>Violet Evergarden: Automemories</em>).</p>
+    </section>
+    <p class="dates">Date tested: 12/11/2026</p>
+  </footer>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/SlickNav/1.0.10/jquery.slicknav.min.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>
